@@ -11,8 +11,8 @@
 * StringBuilder is more efficient than StringBuffer.
 
 ## Situations:
-*     If your string is not going to change use a String class because a String object is immutable.
-*     If your string can change will only be accessed from a single thread, using a StringBuilder is good enough.
-* If your string can change, and will be accessed from multiple threads, use a StringBuffer because StringBuffer is synchronous so you have thread-safety.
+*If your string is not going to change use a String class because a String object is immutable.
+*If your string can change will only be accessed from a single thread, using a StringBuilder is good enough.
+*If your string can change, and will be accessed from multiple threads, use a StringBuffer because StringBuffer is synchronous so you have thread-safety.
 
 
